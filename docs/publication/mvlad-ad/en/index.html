@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- This site was created with Wowchemy. https://www.wowchemy.com -->
-<!-- Last Published: November 24, 2026 --><html lang="en-us" >
+<!-- Last Published: December 2, 2026 --><html lang="en-us" >
 
 
 <head>
@@ -215,7 +215,7 @@
   
   
   
-  <link rel="stylesheet" href="/css/wowchemy.42b156a799ace9005267369a12552956.css" />
+  <link rel="stylesheet" href="/css/wowchemy.b8e7e5bc11348701b4b98c11d3ac695f.css" />
 
   
   
@@ -989,10 +989,14 @@ These limit both the planning performance and the transparency of current diffus
         
         
         
-        <div class="figgrid-item" style="flex-basis: 100%; max-width: 100%"><img src="/media/mvlad-ad/vilad-vla-motivation_hub90ff2a3be657675407af90fc44a4d92_499057_16da3e72d2eb5bc40d2100e5a56126f0.webp"
-                   srcset="/media/mvlad-ad/vilad-vla-motivation_hub90ff2a3be657675407af90fc44a4d92_499057_16da3e72d2eb5bc40d2100e5a56126f0.webp 700w, /media/mvlad-ad/vilad-vla-motivation_hub90ff2a3be657675407af90fc44a4d92_499057_1400x1400_fit_q75_h2_lanczos_3.webp 1400w"
-                   width="1400" height="913"
-                   loading="lazy" data-zoomable alt="" /></div>
+        <div class="figgrid-item" style="flex-basis: 100%; max-width: 100%"><img src="/media/mvlad-ad/vilad-vla-motivation_hub90ff2a3be657675407af90fc44a4d92_499057_1400x3000_fit_q92_h2_lanczos_3.webp"
+                   srcset="/media/mvlad-ad/vilad-vla-motivation_hub90ff2a3be657675407af90fc44a4d92_499057_800x2000_fit_q92_h2_lanczos_3.webp 800w, /media/mvlad-ad/vilad-vla-motivation_hub90ff2a3be657675407af90fc44a4d92_499057_1400x3000_fit_q92_h2_lanczos_3.webp 1400w, /media/mvlad-ad/vilad-vla-motivation_hub90ff2a3be657675407af90fc44a4d92_499057_2400x4500_fit_q92_h2_lanczos_3.webp 1600w"
+                   sizes="(min-width: 2000px) 1060px, (min-width: 1600px) 960px, (min-width: 1200px) 860px, (max-width: 600px) calc(100vw - 40px), 720px"
+                   width="1600" height="1043"
+                   loading="lazy"
+                   data-zoomable
+                   data-zoom-src="/media/mvlad-ad/vilad-vla-motivation.png"
+                   alt="" /></div>
       
     
   </div><figcaption><strong>Figure 1</strong>: Motivation. Comparison of paradigms for LLM/VLM-based autonomous driving. (A) Autoregressive VLMs suffer from high latency due to token-by-token sequential generation. (B) Standard diffusion language models enable parallel generation but operate in a verbose language space. (C) Our proposed Vision-Language-Action Diffusion Model incorporates an expressive codebook to map continuous actions into compact discrete tokens. This design enables simultaneous parallel generation in both action and language spaces, significantly reducing sequence length and achieving the fastest inference speed.</figcaption></figure>
@@ -1038,10 +1042,14 @@ Extensive experiments on the nuScenes and derived reasoning datasets, including 
         
         
         
-        <div class="figgrid-item" style="flex-basis: 100%; max-width: 100%"><img src="/media/mvlad-ad/vilad-vla-new_hu86d3b8fac1e0f3e287336a1a404cbe2b_494860_a6e23f0665d9b50d67522315aaeda952.webp"
-                   srcset="/media/mvlad-ad/vilad-vla-new_hu86d3b8fac1e0f3e287336a1a404cbe2b_494860_a6e23f0665d9b50d67522315aaeda952.webp 700w, /media/mvlad-ad/vilad-vla-new_hu86d3b8fac1e0f3e287336a1a404cbe2b_494860_1400x1400_fit_q75_h2_lanczos_3.webp 1400w"
-                   width="1400" height="608"
-                   loading="lazy" data-zoomable alt="" /></div>
+        <div class="figgrid-item" style="flex-basis: 100%; max-width: 100%"><img src="/media/mvlad-ad/vilad-vla-new_hu86d3b8fac1e0f3e287336a1a404cbe2b_494860_1400x3000_fit_q92_h2_lanczos_3.webp"
+                   srcset="/media/mvlad-ad/vilad-vla-new_hu86d3b8fac1e0f3e287336a1a404cbe2b_494860_800x2000_fit_q92_h2_lanczos_3.webp 800w, /media/mvlad-ad/vilad-vla-new_hu86d3b8fac1e0f3e287336a1a404cbe2b_494860_1400x3000_fit_q92_h2_lanczos_3.webp 1400w, /media/mvlad-ad/vilad-vla-new_hu86d3b8fac1e0f3e287336a1a404cbe2b_494860_2400x4500_fit_q92_h2_lanczos_3.webp 1600w"
+                   sizes="(min-width: 2000px) 1060px, (min-width: 1600px) 960px, (min-width: 1200px) 860px, (max-width: 600px) calc(100vw - 40px), 720px"
+                   width="1600" height="695"
+                   loading="lazy"
+                   data-zoomable
+                   data-zoom-src="/media/mvlad-ad/vilad-vla-new.png"
+                   alt="" /></div>
       
     
   </div><figcaption><strong>Figure 2</strong>: An overview of MVLAD-AD. (A) Discrete Action Tokenization and Geometry-Aware Embedding Learning: We construct a compact codebook of driving actions from real-world data and learn a geometry-aware embedding space via soft-assignment and geometric consistency objectives. (B) Unified Masked VLA Diffusion: Visual, instruction, action, and reasoning tokens are unified into a single sequence for masked generative modeling. “[M]” indicates masked tokens. (C) Optimized Training &amp; Inference: In training, we employ a two-stage learning strategy. In inference, an action-priority decoding strategy is introduced to prioritize trajectory generation for low latency, ensuring the reasoning explanation is highly faithful to the driving actions.</figcaption></figure>
@@ -1394,10 +1402,14 @@ For evaluation, all inference experiments are conducted on a single NVIDIA A100 
         
         
         
-        <div class="figgrid-item" style="flex-basis: 100%; max-width: 100%"><img src="/media/mvlad-ad/inference_time_zoomed_hu7ca4d2cca10ca19534e4f9d7b3a7cbf8_75658_97f5acc2badfae25c271046a8226aa5e.webp"
-                   srcset="/media/mvlad-ad/inference_time_zoomed_hu7ca4d2cca10ca19534e4f9d7b3a7cbf8_75658_97f5acc2badfae25c271046a8226aa5e.webp 700w, /media/mvlad-ad/inference_time_zoomed_hu7ca4d2cca10ca19534e4f9d7b3a7cbf8_75658_1400x1400_fit_q75_h2_lanczos_3.webp 1400w"
-                   width="1400" height="631"
-                   loading="lazy" data-zoomable alt="" /></div>
+        <div class="figgrid-item" style="flex-basis: 100%; max-width: 100%"><img src="/media/mvlad-ad/inference_time_zoomed_hu7ca4d2cca10ca19534e4f9d7b3a7cbf8_75658_1400x3000_fit_q92_h2_lanczos_3.webp"
+                   srcset="/media/mvlad-ad/inference_time_zoomed_hu7ca4d2cca10ca19534e4f9d7b3a7cbf8_75658_800x2000_fit_q92_h2_lanczos_3.webp 800w, /media/mvlad-ad/inference_time_zoomed_hu7ca4d2cca10ca19534e4f9d7b3a7cbf8_75658_1400x3000_fit_q92_h2_lanczos_3.webp 1400w, /media/mvlad-ad/inference_time_zoomed_hu7ca4d2cca10ca19534e4f9d7b3a7cbf8_75658_2400x4500_fit_q92_h2_lanczos_3.webp 1600w"
+                   sizes="(min-width: 2000px) 1060px, (min-width: 1600px) 960px, (min-width: 1200px) 860px, (max-width: 600px) calc(100vw - 40px), 720px"
+                   width="1600" height="721"
+                   loading="lazy"
+                   data-zoomable
+                   data-zoom-src="/media/mvlad-ad/inference_time_zoomed.png"
+                   alt="" /></div>
       
     
   </div><figcaption><strong>Figure 3</strong>: Planning inference time comparison among autoregressive and diffusion-based methods on a single NVIDIA A100 GPU.</figcaption></figure>
